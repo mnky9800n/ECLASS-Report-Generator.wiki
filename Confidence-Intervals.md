@@ -1,7 +1,4 @@
-# Confidence intervals
-
 Likert-scale data is considered ordinal but mapped onto a chi-squared distribution we can calculate confidence intervals using the following equation:
-
     
 Response% +/- ConfidenceInterval = ![equation](http://i.imgur.com/zs4kg0p.png)
         
@@ -59,7 +56,7 @@ in this example).
 Once we know the chi-squared we can use it in the equation above (for each likert response). Thus the example calculation of the Confidence Interval for percent saying "Strongly Agree" gives us:
 
 ![example calculation](http://i.imgur.com/yx8e5mD.jpg) 
-    
+
 ##Sources:
 1. slide 13-14, [http://faculty.nps.edu/rdfricke/OA4109/Lecture%209-1%20--%20Introduction%20to%20Survey%20Analysis.pdf](http://faculty.nps.edu/rdfricke/OA4109/Lecture%209-1%20--%20Introduction%20to%20Survey%20Analysis.pdf)
 2. Accepted response, 
